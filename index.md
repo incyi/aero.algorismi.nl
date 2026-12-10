@@ -19,6 +19,7 @@ AMS Time : <span id="ams-clock"></span>
 [VFR chart by LVNL](https://vfrchart.lvnl.nl)  
 [eAIP by LVNL](https://eaip.lvnl.nl)  
 [Supplementen van Bas Vrijhof](https://www.pplboeken.nl/Webwinkel-Page-2297333/Aanvullingen-op-de-boeken.html)  
+[FAA Aviation Handbooks & Manuals](https://www.faa.gov/regulations_policies/handbooks_manuals/aviation)
 
 ## 📣 The message
 As-Salāmu ʿAlaykum, welcome to my aviation portfolio.
